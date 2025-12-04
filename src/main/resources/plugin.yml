@@ -1,0 +1,26 @@
+#плагин был разработан @BlockByte_Studio
+
+name: BlockWhiteList
+version: '1.0'
+main: org.rofu.blockwhitelist.BlockWhiteList
+api-version: '1.20'
+
+author: Rofu
+
+commands:
+  bwl:
+    usage: /<command> <on|off|add|remove|reload>
+    aliases: [blockwhitelist, blockwl, bwhitelist, blockwhitel]
+  whitelist:
+    usage: /<command> <on|off|add|remove>
+    aliases: [whitel, wl, wlist]
+
+permissions:
+  bwl.*:
+    children:
+      bwl.admin: true
+      bwl.reload: true
+  bwl.admin:
+    default: op
+  bwl.reload:
+    default: op

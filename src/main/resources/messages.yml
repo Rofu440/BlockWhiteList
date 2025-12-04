@@ -1,0 +1,18 @@
+
+messages:
+  no-permission: "&cУ вас нет прав для использования этой команды!"
+  player-not-online: "&cИгрок &e{player} &cне в сети или не существует!"
+  usage: "&eИспользование: &a{usage}"
+  whitelist-enabled: "&aБелый список включен!"
+  whitelist-disabled: "&cБелый список выключен!"
+  whitelist-already-enabled: "&eБелый список уже включен!"
+  whitelist-already-disabled: "&eБелый список уже выключен!"
+  player-added: "&aИгрок &e{player} &aуспешно добавлен в белый список!"
+  player-removed: "&4cИгрок &e{player} &cбыл удален из белого списка!"
+  player-already-whitelisted: "&eИгрок &6{player} &eуже в белом списке!"
+  player-not-whitelisted: "&eИгрок &6{player} &eне найден в белом списке!"
+  config-reloaded: "&aКонфигурация перезагружена!"
+  whitelist-status: "&fСтатус белого списка: &e{status}"
+  whitelist-players: "&6Игроки в белом списке (&a{count}&e): &7{players}"
+
+kick-reason: "&c✘ &4Временно Ведутся Тех.Работы!\n&5Больше информации: ---"
